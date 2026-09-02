@@ -1105,6 +1105,7 @@
       a.className = 'contact-link';
       a.href = c.href;
       a.target = (c.label === 'Email' || c.label === 'Phone') ? '_self' : '_blank';
+      if (a.target === '_blank') a.rel = 'noopener noreferrer';
       a.innerHTML = `<span class="ic">${c.icon}</span><span><span class="cl-label">${c.label}</span><br><span class="cl-value">${c.value}</span></span>`;
       contactLinksEl.appendChild(a);
     });
