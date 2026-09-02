@@ -844,7 +844,7 @@ function initTerminal() {
 
     contact: `📧 Email: <a href="mailto:raghavkhandal72@gmail.com" class="text-brand-cyan underline">raghavkhandal72@gmail.com</a>
 📱 Phone: <a href="tel:+919251110512" class="text-brand-emerald underline">+91 9251110512</a>
-🔗 LinkedIn: <a href="https://linkedin.com/in/raghav-khandal" target="_blank" class="text-brand-neonBlue underline">linkedin.com/in/raghav-khandal</a>
+🔗 LinkedIn: <a href="https://www.linkedin.com/in/raghav-khandal-409591385/" target="_blank" class="text-brand-neonBlue underline">linkedin.com/in/raghav-khandal-409591385</a>
 🐙 GitHub: <a href="https://github.com/raghavkhandal72-coder" target="_blank" class="text-slate-200 underline">github.com/raghavkhandal72-coder</a>`,
 
     hire: `<span class="text-brand-emerald font-bold">🎉 Outstanding decision!</span>
