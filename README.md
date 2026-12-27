@@ -30,3 +30,15 @@ A ultra-clean, high-performance developer portfolio built specifically for **Rag
    ```
 3. Go to **Settings > Pages** in your GitHub repo and choose **main branch / root**.
 4. Your website will be live at `https://raghavkhandal72-coder.github.io/portfolio/`!
+
+## Project explorer
+
+The Projects section includes a recovery simulation, recorded results from
+two real ms-cli proof runs, the suite scoring calculator and local speech
+playback. Public GitHub stats load on demand. Demos work without GitHub.
+Keep explorer.js and explorer.css beside index.html when deploying.
+
+The optional browser checks use Python Playwright. Run
+\`python tests/explorer.py\` with Playwright Chromium installed, or set
+\`CHROMIUM_PATH\` to your local Chromium executable. GitHub responses are
+stubbed for repeatable desktop and mobile checks.
