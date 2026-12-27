@@ -188,6 +188,7 @@
       #nav-toggle { display: flex; }
     }
 
+    @media (max-width: 400px) { .nav-actions .btn-sm { display:none; } }
     #mobile-menu {
       position: fixed; top: 82px; left: 50%; transform: translateX(-50%) translateY(-10px);
       width: min(340px, calc(100% - 32px));
@@ -456,6 +457,8 @@
     footer { padding: 40px 0 60px; border-top: 1px solid var(--border); margin-top: 60px; }
     .footer-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--text-dim); }
   </style>
+  <link rel="stylesheet" href="explorer.css">
+  <script defer src="explorer.js"></script>
 </head>
 
 <body>
@@ -708,10 +711,25 @@
   <section id="projects" class="wrap">
     <div class="section-head reveal">
       <div class="section-kicker"><span class="section-index">04</span><span class="eyebrow">Engineering Projects</span></div>
-      <h2 class="section-title">Production architectures & systems engineering.</h2>
-      <p class="section-lede">Four comprehensive case studies covering high-concurrency graph traversal, cloud ingestion, and telemetry pipelines.</p>
+      <h2 class="section-title">Tools for building reliable AI agents.</h2>
+      <p class="section-lede">Try a recovery scenario, inspect a proof, calculate a security score or hear a local voice.</p>
     </div>
 
+    <div class="explorer" id="explorer" hidden>
+      <div class="explorer-menu" role="group" aria-label="Choose a project"></div>
+      <div class="explorer-panel">
+        <div class="explorer-info">
+          <div id="tool-stack"></div>
+          <h3 id="tool-title"></h3>
+          <p id="tool-description"></p>
+          <a id="tool-source" target="_blank" rel="noopener">View repository</a>
+          <button id="tool-refresh">Load GitHub stats</button>
+          <p id="tool-stats" role="status"></p>
+        </div>
+        <div id="tool-demo" aria-labelledby="tool-title"></div>
+      </div>
+    </div>
+    <h3 style="margin-bottom:18px">Systems engineering case studies</h3>
     <div class="projects-list" id="projects-list">
       <!-- Injected by JS -->
     </div>
